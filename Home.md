@@ -2,7 +2,7 @@ There is a large amount of documentation on MeTTa (some of which may no longer b
 
 [Metta-Lang.dev](https://metta-lang.dev)
 
-There are a number of current implementations which succeed the hyperon-experimental that is referenced above:
+There are a number of current implementations which succeed hyperon-experimental (referenced above):
 
 
 # Petta 
