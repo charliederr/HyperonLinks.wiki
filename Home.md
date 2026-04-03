@@ -19,11 +19,11 @@ pathmap
 
 mork
 
-jupyter kernel
+jupyter MeTTa kernel
 
 
 
-petta
+
 
 fabricPC
 
