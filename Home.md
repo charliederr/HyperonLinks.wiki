@@ -5,7 +5,8 @@ There is a large amount of documentation on MeTTa (some of which may no longer b
 There are a number of current implementations which succeed the hyperon-experimental that is referenced above:
 
 
-# Petta is a prolog implementation that can be found at:
+# Petta 
+is a prolog implementation that can be found at:
 [Patrick Hammer (patham9)' github]
 
 
