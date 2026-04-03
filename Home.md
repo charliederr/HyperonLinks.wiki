@@ -2,6 +2,16 @@ There is a large amount of documentation on MeTTa (some of which may no longer b
 
 [Metta-Lang.dev](https://metta-lang.dev)
 
+There are a number of current implementations which succeed the hyperon-experimental that is referenced above:
+
+
+# Petta is a prolog implementation that can be found at:
+[Patrick Hammer (patham9)' github]
+
+
+# MM2
+
+
 firefly stuff
 
 pathmap
@@ -22,5 +32,5 @@ ASI Chain
 
 ASI Create
 
-MeTTaClaw
+## [MeTTaClaw](https://github.com/patham9/mettaclaw) is a name that may be retired, though currently the new OmegaClaw fork is still fully in sync (as of 2026.04.03 anyhow).
 
