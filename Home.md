@@ -32,5 +32,6 @@ ASI Chain
 
 ASI Create
 
-## [MeTTaClaw](https://github.com/patham9/mettaclaw) is a name that may be retired, though currently the new [OmegaClaw](https://github.com/asi-alliance/OmegaClaw-Core) fork is still fully in sync (as of 2026.04.03 anyhow).
+## Claws
+[MeTTaClaw](https://github.com/patham9/mettaclaw) is a name that may be retired, though currently the new [OmegaClaw](https://github.com/asi-alliance/OmegaClaw-Core) fork is still fully in sync (as of 2026.04.03 anyhow).
 
