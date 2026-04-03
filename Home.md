@@ -7,7 +7,7 @@ There are a number of current implementations which succeed hyperon-experimental
 
 # Petta 
 is a prolog implementation that can be found at:
-[Patrick Hammer (patham9)' github]
+[the PeTTa TrueAGI github location](https://github.com/trueagi-io/PeTTa)
 
 
 # MM2
