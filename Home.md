@@ -24,7 +24,7 @@ Suzi Yoakum-Stover created this resource which allows one to easily
 explore PeTTa as well. It's located here:
 [Jupyter MeTTa kernel](https://github.com/trueagi-io/jupyter-petta-kernel)
 
-## MM2
+## mm2
 
 Minimal MeTTa 2 exists as a subset of the larger MeTTa language
 in [MORK](https://github.com/trueagi-io/MORK) which is an acronym
