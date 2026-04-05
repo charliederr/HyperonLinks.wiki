@@ -1,3 +1,5 @@
+The MeTTa language was originally designed by Alexey Potapov and Ben Goertzel.
+
 There is a large amount of documentation on MeTTa (some of which may no longer be fully up to date?) at:
 
 [Metta-Lang.dev](https://metta-lang.dev)
@@ -5,24 +7,37 @@ There is a large amount of documentation on MeTTa (some of which may no longer b
 There are a number of current implementations which succeed hyperon-experimental (referenced above):
 
 
-# Petta 
-is a prolog implementation that can be found at:
+## Petta 
+is a prolog implementation originally created by Patrick Hammer and 
+Peter Isaev that can be found at:
 [the PeTTa TrueAGI github location](https://github.com/trueagi-io/PeTTa)
+
+### MettaWamJam
 Mike Archbold has also created an easy to set up docker which showcases 
 the chess program he wrote in meTTa, but also allows one to play with
 PeTTa quite easily. It's here:
 [MWJ](https://github.com/trueagi-io/MettaWamJam)
 
+### Jupyter MeTTa kernel
+Suzi Yoakum-Stover created this resource which allows one to easily
+explore PeTTa as well. It's located here:
+[Jupyter MeTTa kernel]()
 
-# MM2
+## MM2
 
+Adam Vandervorst, Luke
 Minimal MeTTa 2 exists as a subset of the larger MeTTa language
 in [MORK](https://github.com/trueagi-io/MORK) which is an acronym
 for MeTTa Optimal Reduction Kernel, a blazingly fast hypergraph
 reduction kernel
+The documentation for MORK lives in the 
+[associated github wiki](https://github.com/trueagi-io/MORK/wiki) 
+
+MORK leverages [PathMap](https://github.com/Adam-Vandervorst/PathMap) which is 
+documented via its own [book](https://pathmap-rs.github.io/)
 
 
-firefly stuff
+
 
 pathmap
 
