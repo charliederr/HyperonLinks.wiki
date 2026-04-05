@@ -1,14 +1,15 @@
+# MeTTa
 The MeTTa language was originally designed by Alexey Potapov and Ben Goertzel.
 
-There is a large amount of documentation on MeTTa (some of which may no longer be fully up to date?) at:
-
+There is a large amount of documentation on MeTTa (some of which may no 
+longer be fully up to date?) at:
 [Metta-Lang.dev](https://metta-lang.dev)
 
-There are a number of current implementations which succeed hyperon-experimental (referenced above):
-
+There are a number of current implementations which succeed 
+hyperon-experimental (referenced above):
 
 ## Petta 
-is a prolog implementation originally created by Patrick Hammer and 
+PeTTa is a prolog implementation originally created by Patrick Hammer and 
 Peter Isaev that can be found at:
 [the PeTTa TrueAGI github location](https://github.com/trueagi-io/PeTTa)
 
@@ -21,15 +22,17 @@ PeTTa quite easily. It's here:
 ### Jupyter MeTTa kernel
 Suzi Yoakum-Stover created this resource which allows one to easily
 explore PeTTa as well. It's located here:
-[Jupyter MeTTa kernel]()
+[Jupyter MeTTa kernel](https://github.com/trueagi-io/jupyter-petta-kernel)
 
 ## MM2
 
-Adam Vandervorst, Luke
 Minimal MeTTa 2 exists as a subset of the larger MeTTa language
 in [MORK](https://github.com/trueagi-io/MORK) which is an acronym
 for MeTTa Optimal Reduction Kernel, a blazingly fast hypergraph
-reduction kernel
+reduction kernel, in development by Adam Vandervorst, Luke Peterson,
+Remy Clarke, Igor Malovitsa, Anneline Daggelinckx and other team 
+members/contributors.
+
 The documentation for MORK lives in the 
 [associated github wiki](https://github.com/trueagi-io/MORK/wiki) 
 
@@ -38,12 +41,6 @@ documented via its own [book](https://pathmap-rs.github.io/)
 
 
 
-
-pathmap
-
-mork
-
-jupyter MeTTa kernel
 
 
 
