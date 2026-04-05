@@ -16,6 +16,11 @@ PeTTa quite easily. It's here:
 
 # MM2
 
+Minimal MeTTa 2 exists as a subset of the larger MeTTa language
+in [MORK](https://github.com/trueagi-io/MORK) which is an acronym
+for MeTTa Optimal Reduction Kernel, a blazingly fast hypergraph
+reduction kernel
+
 
 firefly stuff
 
