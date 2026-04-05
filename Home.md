@@ -39,6 +39,11 @@ The documentation for MORK lives in the
 MORK leverages [PathMap](https://github.com/Adam-Vandervorst/PathMap) which is 
 documented via its own [book](https://pathmap-rs.github.io/)
 
+# DAS
+Andres Senna and his team have created the distributed atom space, which 
+is designed to allow processing and communication to occur non-locally
+in our Hyperon ecosystem.
+
 # FabricPC
 Matthew Behrend has created [FabricPC](https://github.com/trueagi-io/FabricPC)
 which is a framework for both research and production projects leveraging 
