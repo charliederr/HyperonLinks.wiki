@@ -8,7 +8,10 @@ There are a number of current implementations which succeed hyperon-experimental
 # Petta 
 is a prolog implementation that can be found at:
 [the PeTTa TrueAGI github location](https://github.com/trueagi-io/PeTTa)
-Mike Archbold's mwj
+Mike Archbold has also created an easy to set up docker which showcases 
+the chess program he wrote in meTTa, but also allows one to play with
+PeTTa quite easily. It's here:
+[MWJ](https://github.com/trueagi-io/MettaWamJam)
 
 
 # MM2
